@@ -1,0 +1,290 @@
+#fc {
+  margin: 32px 0 60px;
+  overflow-wrap: anywhere;
+}
+#fc [hidden] {
+  display: none !important;
+}
+#fc h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+#fc p {
+  color: #56564f;
+  margin: 10px 0 22px;
+}
+.fcbar,
+.fcmeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+  font-size: 14px;
+}
+#fc button,
+#fc select {
+  color: #222;
+  background: white;
+  border: 1.5px solid #222;
+  border-radius: 11px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+#fc button:hover:enabled {
+  background: #fff0b3;
+}
+#fc button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#fc #compare {
+  background: #ffda56;
+  font-size: 16px;
+  box-shadow: 2px 2px #222;
+  padding: 11px 22px;
+}
+#fc select {
+  font-size: 12px;
+  padding: 5px;
+}
+#fc input {
+  accent-color: #222;
+}
+#fc label {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+}
+#fcinput > .fcbar:first-child {
+  background: #f6efdf;
+  padding: 10px 14px;
+  border-radius: 14px;
+}
+#fc #reset,
+.fcbar a,
+.fcbox strong {
+  margin-right: auto;
+}
+#fc #reset,
+.fcbar a {
+  margin-left: auto;
+  margin-right: 0;
+}
+.fcbar a {
+  text-decoration: underline;
+}
+.fcpanels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 18px 0 12px;
+}
+.fcbox {
+  border: 2px solid;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 3px 4px #222;
+}
+.fcbox.drag {
+  outline: 4px solid #438a66;
+}
+.fcbox .fcbar {
+  background: #e8e4ff;
+  border-bottom: 1px solid #222;
+  padding: 12px;
+}
+#panel1 .fcbar {
+  background: #cef2dc;
+}
+.fcbox .fcbar strong {
+  font-size: 16px;
+}
+.fcmeta {
+  padding: 7px 12px;
+  border-bottom: 1px dashed #dad8d2;
+  color: #615e55;
+  font-size: 12px;
+}
+.fcmeta span {
+  flex: 1;
+}
+.fcbox textarea {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  resize: vertical;
+  height: 44vh;
+  min-height: 260px;
+  overflow: auto;
+  white-space: pre;
+  font:
+    15px/1.6 Consolas,
+    monospace;
+  tab-size: 4;
+  border: 0;
+  outline-offset: -3px;
+}
+#fcstatus:not(:empty) {
+  padding: 10px;
+  color: #9b321a;
+  font-weight: bold;
+}
+#fcresult {
+  scroll-margin: 12px;
+}
+#filesummary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  font-size: 13px;
+}
+#filesummary div {
+  padding: 10px;
+  background: #e8e4ff;
+  border-radius: 10px;
+}
+#filesummary div + div {
+  background: #cef2dc;
+}
+#reading {
+  background: white;
+  border: 2px solid #222;
+  border-radius: 14px;
+  overflow: hidden;
+}
+#reading > .fcbar {
+  background: #fff0c8;
+  padding: 10px;
+  border-bottom: 1px solid;
+}
+#fc #full {
+  margin-left: auto;
+}
+#viewport {
+  display: flex;
+  height: 70vh;
+  min-height: 180px;
+  resize: vertical;
+  overflow: hidden;
+}
+.fcpane {
+  min-width: 0;
+  flex: 1;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.fcpane + .fcpane {
+  border-left: 1px solid #aaa;
+}
+.fccanvas {
+  position: relative;
+}
+.fcline,
+#fc .fcgap {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  min-height: 26px;
+  box-sizing: border-box;
+  align-items: flex-start;
+  font:
+    14px/26px Consolas,
+    monospace;
+}
+.fcline code {
+  font: inherit;
+  white-space: pre;
+  tab-size: 4;
+  min-width: 0;
+}
+.wrapped .fcline code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.fcnum {
+  position: sticky;
+  left: 0;
+  background: #f4f3ef;
+  color: #636364;
+  flex: none;
+  width: 9ch;
+  padding-right: 6px;
+  margin-right: 10px;
+  align-self: stretch;
+  white-space: pre;
+  text-align: right;
+  user-select: none;
+}
+.single .fcnum {
+  width: 16ch;
+}
+.fcadd {
+  background: #d5f7df;
+}
+.fcdel {
+  background: #ffe3df;
+}
+.fcmod {
+  background: #fff3c5;
+}
+.fcvoid {
+  background: #f7f6f4;
+}
+.fcfocus {
+  box-shadow: inset 0 0 0 1px #957010;
+}
+#fc mark {
+  background: #ffb959;
+  color: #251800;
+  font-weight: bold;
+}
+#fc .fcgap {
+  justify-content: center;
+  background: #edf1fe;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+}
+.fcmodal {
+  overflow: hidden;
+}
+#reading.fcfull {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0;
+}
+.fcfull #viewport {
+  flex: 1;
+  resize: none;
+}
+@media (max-width: 700px) {
+  .fcpanels,
+  #filesummary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fcbox textarea {
+    height: 32vh;
+    min-height: 190px;
+  }
+  #fc button {
+    padding: 7px;
+    font-size: 13px;
+  }
+  .fcbar {
+    gap: 6px;
+  }
+  .fcnum {
+    font-size: 11px;
+    margin-right: 4px;
+  }
+  .fcline {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,105 @@
+const text={
+zh:`免费在线小游戏攻略：玩法、计分与通关技巧|按玩法找游戏，查看操作方法、过关条件和容易忽略的规则。想每天换一道题，可以从每日熄灯挑战开始。|目标与规则|实战示例|常见问题|查看玩法与攻略|回到游戏|这些游戏的记录保存在当前浏览器。更换设备或清除网站数据后，进度不会自动恢复。|游戏攻略
+记忆翻牌|把 12 张牌全部配对，最少需要 6 步。假如前两张不同，下一次先翻一张新牌；看到熟悉的图案，再去翻它的搭档。|为什么看牌按钮变灰了？|每局只有一次 2 秒预览。已经翻开一张牌时，要先完成这一对尝试，才能使用尚未消耗的预览。
+限时抓钩采矿|前两关都限时 60 秒，目标分别为 500 和 1000 分。连续抓到 100 分小金矿和 300 分大金矿，第二次多得 50 分，合计 450 分。|抓到石头值得用炸弹吗？|石头只有 10 分，回收却很慢。回收途中点炸弹能立即空手收钩，但会断连。每关有 3 枚炸弹和 2 次磁吸，过关后购物不扣成绩。
+十二步方块消除|先看消除后哪些方块会落到一起。移走两个挡路的蓝块得 4 分，再合并消除六个红块得 36 分，两步共 40 分。|为什么还有方块就结束了？|每局只算 12 次有效消除，无需清空棋盘。斜角不连通。最优组合会标出当前最大的一组，不会预测后续掉落。
+咖啡制作与店铺经营|第一天用热饮杯按顺序加入咖啡和水，完成 3 杯美式。第 3 天要交付 5 杯，其中至少 2 杯完美。第 19 天起部分订单还要沿金点描出拉花。|怎样练习而不损失爱心？|在悠闲制作里任选饮品练习，不限时也不发经营金币。高峰挑战限时 90 秒。旧版六单玩法可从游戏下方的经典版进入。
+熄灯逻辑谜题|点角落会翻转 3 格，点非角落的边格会翻转 4 格，点内部会翻转 5 格。先试着把第一行的亮灯逐个向下消去。|只剩最后一行亮灯怎么办？|先撤销或重开，换一种第一行的点击组合，再逐行往下消。连续点同一格两次会抵消效果，却多用两步。
+数字滑块拼图|前三列的第一行应为 1、2、3。把空位移到目标数字旁，再让数字滑入；第 5 关起首行还要排入 4。|数字排好了为什么没过关？|最后的空位也有固定位置。3×3 的末行要排成 7、8、空位；4×4 的末行是 13、14、15、空位。提示提供下一步建议，不保证最短解。
+汉诺塔移盘解谜|第一关先把最小盘移到右柱，再把中盘移到中柱，最后把小盘叠到中盘上。此时最大盘就能直接移到右柱。|最少步数怎么算？|先移走上面的盘，再移动最大盘，最后叠回。3 到 7 个盘的理论最少步数依次是 7、15、31、63、127。
+钓鱼与海洋图鉴|10、30、60、100、200、500 米的每种物品分别需要 2、3、4、5、6、7 件。浅滩即使钓到 18 件，只要有一种不足 2 件，就还不能进入珊瑚花园。|金币够了为什么没解锁下一层？|看图鉴里的 ✦ 补齐缺项。金币自动升级容量、收线速度和幸运。商店道具要手动购买，每份可用两竿，每竿前都要点使用。
+物理射箭闯关|第一波有 18 支箭，第二波有 24 支。先试一箭判断落点，下一箭尽量只改角度或力度中的一项，方便修正。|为什么命中后守卫还在？|每个守卫需要两次命中，绿色守卫还会治疗同伴。先集中处理一个目标，并留意红色蓄力提示。
+画线修路闯关|先画一条连通两岸的缓坡，再局部修补。第 5 关起要在闪电标记前积累速度，避免失去动力后紧接着遇到陡坡。|画到终点了为什么还会停车？|沿路线检查 43 个路点是否都有笔迹。缺口要补齐，红色陡坡要拉长、放缓。成绩按发车次数记录，修改路线本身不算发车。
+萌宠订单与托盘解谜|如果小猫先要咖啡再要草莓，且其他顾客暂时不收草莓，先取草莓会占一格托盘。咖啡送出后，草莓会自动跟着送出。|托盘满了还能继续吗？|可以直接送出顾客当前要的餐点。三条传送带都被挡住时再撤销。12 关共 36 星，首次撤销和首次获得提示各减一星。
+翻跳切水果挑战|水果值 1 金币，木块值 2 金币。相邻两次切割间隔都小于 1.25 秒时，连续切木块、水果、木块可得 5 枚基础金币和 3 枚连击奖励。|重试能重复拿金币吗？|同一关已领过的基础金币不会再发。先用练习模式熟悉尖刺位置，再瞄准终点金色区域争取额外 15 枚金币。
+每日熄灯挑战|每天一道 4×4 熄灯题。点击会翻转本格和相邻的上下左右格，全部熄灭就过关。先解决第一行，再处理第二行，留意最后一排。|每天什么时候换题？|按 UTC 零点换题，即北京时间早上 8 点。换题后重新打开页面。同一天可以反复挑战最少步数，重复完成不会多算连续天数。`,
+en:`Free browser game guides and scoring tips|Choose a game by its mechanics, learn what counts as a win and see a worked example. For a fresh puzzle each day, try the daily lights challenge.|Goals and rules|Example round|Common questions|Read the game guide|Back to game|Records stay in this browser. Clearing site data or changing devices does not transfer your progress.|Game guides
+Memory matching|Twelve cards take at least six turns. After a mismatch, turn over one new card first. If you recognize it, reveal its partner.|Why is Peek unavailable?|You get one two-second preview per round. Finish any open pair before using it.
+Timed hook mining|The first two targets are 500 and 1,000 in 60 seconds each. A 100-point nugget followed by a 300-point one earns 450 with the chain bonus.|When should I drop a rock?|A rock pays only 10. Drop it while reeling to save time at the cost of your chain. Each stage gives three bombs and two magnets.
+12-move block puzzle|Clear two blocking tiles for 4 points, then six connected tiles for 36. That is 40 in two moves.|Why did the round end with tiles left?|You have 12 valid clears. Diagonals do not connect. The hint finds the largest current group without predicting refills.
+Coffee making and café management|On day one, pour coffee then water into a hot cup for three Americanos. Day three needs five drinks including two perfect ones. Some orders need latte art from day 19.|Where can I practice?|Free brew has no timer or earnings. Rush lasts 90 seconds. The Classic link opens the original six-order game.
+Lights-out logic puzzle|A corner toggles three cells, an edge four and an interior tile five. Start by clearing lit cells on the top row from below.|What if the last row stays lit?|Undo or restart with different first-row choices. Tapping a cell twice cancels its effect but costs two moves.
+Sliding number puzzle|Move the gap next to the tile you need. The first row is 1, 2, 3 on a small board and includes 4 from level five.|Why is a sorted board unfinished?|The last row must read 7, 8, gap or 13, 14, 15, gap. Hints suggest a move, not necessarily the shortest path.
+Tower of Hanoi puzzle|For three discs start small to right, medium to middle, small to middle. The largest can now move right.|What is the minimum?|Move the stack above the largest twice, plus one move for the largest. Three to seven discs take 7, 15, 31, 63 and 127 moves.
+Fishing and collecting|At 10, 30, 60, 100, 200 and 500 m you need 2, 3, 4, 5, 6 and 7 of each item respectively. Eighteen catches alone may leave gaps in the first zone.|Why is the next sea locked?|Check ✦ in the journal. Coins upgrade equipment. Buy tools manually, then activate one before each cast. Each purchase covers two casts.
+Physics archery|You have 18 arrows in wave one and 24 in wave two. Watch your first landing and adjust either angle or power at a time.|Why did a guard survive?|Guards take two hits and green healers can restore allies. Focus on one target and watch for red charge warnings.
+Draw a road puzzle|Build a gentle continuous path. From level five, carry speed past the lightning marker and avoid a steep climb immediately after it.|Why does the vehicle stop?|Check all 43 points for gaps and flatten red slopes. Editing does not count as a launch.
+Pet café order puzzle|If the cat wants coffee then berries, taking berries first uses tray space unless another pet wants them. Serve coffee to release them automatically.|Can I play with a full tray?|Direct matches still work. Undo if all three belts are blocked. Across 12 levels there are 36 stars. Undo and hints each cost one star on first use.
+Fruit slicing and jumps|Fruit pays 1 and wood 2. Slice wood, fruit and wood less than 1.25 seconds apart for 5 base coins and 3 extra.|Can I collect the same coins again?|Retrying a route does not repay base coins. Practice past spikes and aim for the gold finish for 15 extra.
+Daily lights puzzle|Turn off all 16 lights on a 4×4 board. A tap toggles the cell and its orthogonal neighbors. Clear the top row from below first.|When does the puzzle change?|Reopen after midnight UTC. Replay for fewer moves. Multiple wins on the same date count once toward your streak.`,
+de:`Anleitungen für kostenlose Browserspiele|Wähle ein Spiel und entdecke Beispiele, Ziele und Tipps. Die tägliche Lichtaufgabe wechselt jeden Tag.|Ziele und Regeln|Spielbeispiel|Häufige Fragen|Zur Spielanleitung|Zum Spiel|Spielstände bleiben in diesem Browser. Beim Löschen der Websitedaten gehen sie verloren. Ein Gerätewechsel überträgt sie nicht.|Spielanleitungen
+Paare finden|Für zwölf Karten brauchst du mindestens sechs Züge. Decke nach einem Fehlversuch zuerst eine neue Karte auf und suche ihr bekanntes Gegenstück.|Warum ist die Vorschau gesperrt?|Du hast einmal pro Runde zwei Sekunden Vorschau. Beende erst das offene Paar.
+Goldsuche mit Greifer|Die ersten Ziele sind 500 und 1.000 in je 60 Sekunden. 100 und danach 300 bringen mit Bonus 450.|Wann lohnt sich Abwerfen?|Steine bringen nur 10. Abwerfen spart Zeit, beendet aber die Serie. Pro Stufe gibt es drei Bomben und zwei Magnete.
+Blöcke in zwölf Zügen|Zwei störende Blöcke bringen 4, danach sechs verbundene 36. Das ergibt 40 in zwei Zügen.|Warum bleiben Blöcke übrig?|Nach zwölf gültigen Gruppen ist Schluss. Diagonalen zählen nicht. Der Tipp markiert die größte aktuelle Gruppe.
+Kaffee zubereiten und Café führen|Am ersten Tag drei Americanos aus Kaffee und Wasser im heißen Becher servieren. Tag drei verlangt fünf Getränke, zwei perfekt. Ab Tag 19 gibt es Latte Art.|Wo kann ich üben?|Freies Spiel hat weder Zeitdruck noch Einnahmen. Ansturm dauert 90 Sekunden. Klassisch öffnet sechs Bestellungen.
+Lichtschalter-Rätsel|Eine Ecke ändert drei Felder, der Rand vier, die Mitte fünf. Lösche die obere Reihe von unten.|Unten bleibt Licht an?|Ändere die erste Reihe und arbeite wieder nach unten. Zweimal dasselbe Feld kostet zwei Züge ohne Wirkung.
+Schiebepuzzle mit Zahlen|Schiebe die Lücke neben die gewünschte Zahl. Oben stehen 1, 2, 3 und ab Stufe fünf auch 4.|Wo gehört die Lücke hin?|Unten rechts nach 7, 8 oder 13, 14, 15. Tipps garantieren keinen kürzesten Weg.
+Türme von Hanoi|Bei drei Scheiben zuerst die kleine nach rechts, die mittlere zur Mitte und die kleine darauf. Jetzt kann die große nach rechts.|Wie viele Züge sind nötig?|Für drei bis sieben Scheiben sind mindestens 7, 15, 31, 63 und 127 Züge nötig.
+Angeln und Sammeln|Bei 10, 30, 60, 100, 200 und 500 m brauchst du 2, 3, 4, 5, 6 bzw. 7 pro Art. 18 Fänge allein reichen nicht.|Warum bleibt die Tiefe gesperrt?|Prüfe ✦ im Buch. Münzen verbessern die Ausrüstung. Werkzeuge vor jedem Wurf aktivieren, zwei Einsätze pro Kauf.
+Bogenschießen mit Flugbahn|Du hast erst 18, dann 24 Pfeile. Ändere nach dem ersten Schuss nur Winkel oder Kraft.|Warum steht die Wache noch?|Sie braucht zwei Treffer. Grüne Heiler können Verbündete heilen. Achte auf rote Warnungen.
+Straßen zeichnen|Zeichne eine sanfte Strecke. Ab Stufe fünf brauchst du hinter dem Blitz Schwung.|Warum hält das Fahrzeug an?|Prüfe 43 Punkte auf Lücken und flache rote Steigungen ab. Nur Starts zählen.
+Café-Bestellungen sortieren|Will die Katze Kaffee vor Beeren, warten die Beeren auf dem Tablett, sofern kein anderer Gast sie braucht. Kaffee löst die Ausgabe aus.|Was tun bei vollem Tablett?|Direkte Treffer gehen noch. Bei drei blockierten Bändern zurückgehen. In 12 Stufen gibt es 36 Sterne. Tipp und Rücknahme kosten je einmal einen Stern.
+Früchte schneiden|Obst bringt 1, Holz 2. Holz, Obst und Holz mit Abständen unter 1,25 Sekunden bringen 5 plus 3 Münzen.|Gibt es Münzen beim Neustart?|Bereits erhaltene Grundbeträge gibt es nicht erneut. Das goldene Ziel bringt 15 extra.
+Tägliches Lichträtsel|Lösche alle 16 Felder. Ein Klick schaltet auch waagerechte und senkrechte Nachbarn um. Beginne oben.|Wann wechselt die Aufgabe?|Nach 00:00 UTC neu öffnen. Wiederholungen verbessern die Zugzahl, zählen aber nur einmal für die Serie.`,
+fr:`Guides des jeux gratuits en ligne|Choisissez un jeu et consultez ses objectifs, un exemple et des conseils. Le défi des lumières change chaque jour.|Objectifs et règles|Exemple de partie|Questions fréquentes|Voir le guide|Retour au jeu|Les parties restent dans ce navigateur. Effacer les données du site supprime la progression. Elle ne suit pas un changement d’appareil.|Guides de jeu
+Jeu de mémoire|Douze cartes demandent au moins six tours. Après une erreur, retournez une nouvelle carte puis cherchez sa jumelle connue.|Pourquoi l’aperçu est-il bloqué ?|Il dure deux secondes une fois par partie. Terminez la paire en cours avant de l’utiliser.
+Mine et grappin|Visez 500 puis 1 000 en 60 secondes chacun. Deux prises de 100 puis 300 donnent 450 avec le bonus.|Quand lâcher un rocher ?|Il vaut 10. Le lâcher fait gagner du temps mais brise la série. Chaque niveau offre trois bombes et deux aimants.
+Blocs en douze coups|Deux blocs gênants donnent 4, puis six voisins donnent 36. Total de 40 en deux coups.|Pourquoi reste-t-il des blocs ?|La partie finit après douze groupes valides. Les diagonales ne comptent pas. L’indice vise le plus grand groupe actuel.
+Préparer du café et gérer un bar|Servez trois americanos avec café puis eau dans une tasse chaude. Au jour 3, faites cinq boissons dont deux parfaites. Le dessin arrive dès le jour 19.|Où pratiquer ?|Le mode libre est sans chrono ni gains. Le rush dure 90 secondes. Le mode classique comporte six commandes.
+Énigme des lumières|Un coin change trois cases, un bord quatre et le centre cinq. Éteignez la première rangée depuis celle du dessous.|La dernière rangée reste allumée ?|Changez les choix du haut et recommencez. Deux pressions identiques s’annulent mais coûtent deux coups.
+Taquin numérique|Placez le vide à côté du nombre voulu. En haut, rangez 1, 2, 3 puis aussi 4 dès le niveau 5.|Où placer le vide ?|En bas à droite après 7, 8 ou 13, 14, 15. L’indice ne garantit pas le trajet optimal.
+Tours de Hanoï|Avec trois disques, déplacez le petit à droite, le moyen au centre puis le petit dessus. Le grand passe à droite.|Quel est le minimum ?|De trois à sept disques, comptez 7, 15, 31, 63 et 127 coups.
+Pêche et collection|À 10, 30, 60, 100, 200 et 500 m, il faut respectivement 2, 3, 4, 5, 6 et 7 prises par espèce. Dix-huit prises ne suffisent pas toujours.|Pourquoi la zone reste-t-elle fermée ?|Vérifiez les ✦ du carnet. Les pièces améliorent le matériel. Activez les outils avant chaque lancer, deux usages par achat.
+Tir à l’arc|Vous avez 18 puis 24 flèches. Après le premier tir, changez seulement l’angle ou la puissance.|Pourquoi le garde résiste-t-il ?|Deux coups sont nécessaires et les soigneurs verts peuvent le soigner. Surveillez les alertes rouges.
+Dessiner une route|Tracez une pente douce. Dès le niveau 5, prenez de l’élan avant l’éclair.|Pourquoi la voiture s’arrête-t-elle ?|Vérifiez les 43 points et adoucissez les pentes rouges. Seuls les départs comptent.
+Commandes des animaux|Si le chat veut le café avant les fraises, elles attendent sur le plateau sauf si un autre client les demande. Le café déclenche le service.|Plateau plein ?|Servez directement si possible. Annulez si les trois tapis sont bloqués. Sur 36 étoiles en 12 niveaux, indice et annulation coûtent chacun une étoile à la première utilisation par niveau.
+Saut et découpe de fruits|Un fruit vaut 1 et le bois 2. Bois, fruit et bois à moins de 1,25 seconde d’intervalle donnent 5 plus 3 pièces.|Peut-on regagner les pièces ?|Les gains de base ne se répètent pas. Visez la zone dorée pour 15 de plus.
+Défi quotidien des lumières|Éteignez les 16 cases. Une pression inverse aussi les voisines horizontales et verticales. Commencez en haut.|Quand le défi change-t-il ?|Rouvrez après minuit UTC. Les essais peuvent améliorer le score mais ne comptent qu’une fois dans la série du jour.`,
+es:`Guías de juegos gratis en línea|Elige un juego y descubre sus objetivos, ejemplos y consejos. El reto de luces cambia cada día.|Objetivos y reglas|Ejemplo de partida|Preguntas frecuentes|Ver guía del juego|Volver al juego|Las partidas se guardan en este navegador. Borrar los datos del sitio elimina el progreso y cambiar de dispositivo no lo transfiere.|Guías de juego
+Memoria y parejas|Doce cartas requieren al menos seis turnos. Tras fallar, descubre una carta nueva y busca su pareja si la recuerdas.|¿Por qué no puedo mirar?|La vista previa dura dos segundos una vez por partida. Termina primero la pareja abierta.
+Minería con gancho|Consigue 500 y luego 1000 en 60 segundos por nivel. Capturar 100 y después 300 suma 450 con la bonificación.|¿Cuándo conviene soltar una roca?|Vale solo 10. Soltarla ahorra tiempo pero rompe la racha. Hay tres bombas y dos imanes por nivel.
+Bloques en doce movimientos|Quita dos bloques por 4 puntos y luego seis juntos por 36. Son 40 en dos jugadas.|¿Por qué quedan bloques?|La partida acaba tras doce grupos válidos. No cuentan diagonales. La pista marca el mayor grupo actual.
+Preparar café y gestionar la tienda|Prepara tres americanos con café y agua en vaso caliente. El día 3 pide cinco bebidas, dos perfectas. El arte latte aparece desde el día 19.|¿Cómo practicar?|El modo libre no tiene tiempo ni ganancias. Hora punta dura 90 segundos. Clásico ofrece seis pedidos.
+Puzle de luces|Una esquina cambia tres casillas, un borde cuatro y el centro cinco. Apaga la fila superior desde abajo.|¿Quedan luces al final?|Cambia las elecciones de la primera fila y repite. Dos toques iguales se anulan pero cuestan dos movimientos.
+Puzle deslizante|Acerca el hueco al número deseado. Arriba coloca 1, 2, 3 y desde el nivel 5 añade el 4.|¿Dónde va el hueco?|Abajo a la derecha tras 7, 8 o 13, 14, 15. La pista no garantiza el camino más corto.
+Torres de Hanói|Con tres discos mueve el pequeño a la derecha, el mediano al centro y el pequeño encima. El grande ya puede ir a la derecha.|¿Cuál es el mínimo?|De tres a siete discos hacen falta 7, 15, 31, 63 y 127 movimientos.
+Pesca y colección|A 10, 30, 60, 100, 200 y 500 m necesitas 2, 3, 4, 5, 6 y 7 de cada tipo respectivamente. Dieciocho capturas pueden no bastar.|¿Por qué sigue bloqueado el mar?|Busca ✦ en el diario. Las monedas mejoran el equipo. Activa los objetos antes de lanzar. Cada compra permite dos usos.
+Tiro con arco|Tienes 18 y después 24 flechas. Tras el primer tiro cambia solo el ángulo o la fuerza.|¿Por qué sigue en pie el guardia?|Necesita dos impactos y los verdes curan aliados. Vigila los avisos rojos.
+Dibujar carreteras|Dibuja una pendiente suave. Desde el nivel 5 toma impulso antes del rayo.|¿Por qué se detiene el vehículo?|Revisa los 43 puntos y suaviza las pendientes rojas. Solo cuentan las salidas.
+Pedidos de mascotas|Si el gato pide café antes de las fresas, estas esperan en la bandeja salvo que otro cliente las pida. El café libera las fresas.|¿Bandeja llena?|Aún puedes servir directamente. Deshaz si se bloquean las tres cintas. Hay 36 estrellas en 12 niveles. Pista y deshacer restan una cada uno al primer uso por nivel.
+Saltos y corte de frutas|Una fruta vale 1 y la madera 2. Madera, fruta y madera con intervalos menores de 1,25 segundos dan 5 monedas más 3 extra.|¿Se repiten las monedas?|Reintentar no repite el pago base. Apunta al final dorado para ganar 15 más.
+Reto diario de luces|Apaga las 16 casillas. Cada toque invierte también las vecinas horizontales y verticales. Empieza arriba.|¿Cuándo cambia?|Vuelve a abrir tras la medianoche UTC. Mejora tus movimientos con más intentos. Solo cuenta una victoria diaria para la racha.`,
+ja:`無料ブラウザゲームの攻略と得点ルール|遊び方から選んで、クリア条件や具体例を確認できます。毎日新しい問題に挑むなら消灯チャレンジへ。|目標とルール|プレイ例|よくある質問|遊び方と攻略を見る|ゲームに戻る|記録はこのブラウザに保存されます。サイトデータを消すと失われ、別の端末には引き継がれません。|ゲーム攻略
+神経衰弱|12枚は最短6手。外れたら次は新しいカードを先に開き、覚えている絵ならもう1枚を選びます。|なぜプレビューが使えない？|1ゲームに1回、2秒間だけ使えます。1枚開いているときは先にペアを終えます。
+制限時間付き鉱山ゲーム|最初の2面は各60秒で500点、1000点が目標。100点の次に300点を取るとボーナス込みで450点です。|岩を捨てるタイミングは？|岩は10点。回収中に捨てると時間を節約できますが連続記録は切れます。各面で爆弾3個と磁石2回が使えます。
+12手のブロック消し|邪魔な2個で4点、その後つながった6個で36点。2手で計40点です。|ブロックが残っていても終了？|12回消すと終了。斜めはつながりません。ヒントは今ある最大の組を示します。
+コーヒー作りとカフェ経営|初日はホットにコーヒーと水を順に入れて3杯。3日目は5杯中2杯が完璧であることが条件。19日目からラテアートも登場。|練習するには？|自由制作は時間制限も収入もなし。ラッシュは90秒。旧版では6件の注文に挑めます。
+消灯パズル|角は3マス、辺は4マス、中央は5マス反転。上段の明かりを下から消します。|最下段が残ったら？|最上段の押し方を変えて再挑戦。同じ場所を2回押すと元に戻りますが2手消費します。
+数字スライドパズル|動かす数字の隣に空白を運びます。上段は1、2、3で、5面からは4も入ります。|空白はどこに置く？|最下段は7、8、空白または13、14、15、空白。ヒントが最短とは限りません。
+ハノイの塔|3枚なら小を右、中を中央、小を中央へ。これで大を右へ移せます。|最短手数は？|3枚から7枚まで順に7、15、31、63、127手です。
+釣りと海の図鑑|10、30、60、100、200、500mで各種類2、3、4、5、6、7個が必要です。最初の18個が同じ種類に偏ると進めません。|なぜ海域が開かない？|図鑑の✦を確認。コインは装備強化に使います。道具は1購入2回分で毎回投げる前に使用します。
+弓の物理ゲーム|矢は最初18本、次は24本。初弾を見て角度か強さだけを変えてみましょう。|なぜ敵が倒れない？|2発必要で、緑の敵は仲間を回復します。赤い予告に注意。
+道を描くパズル|なだらかな道を描きます。5面からは雷の前で勢いをつけましょう。|車が止まるのはなぜ？|43地点の隙間と赤い急坂を確認。描き直しは発車回数に含まれません。
+動物カフェの注文パズル|猫がコーヒーの次に苺を頼んだら、他の客が欲しがらない苺はトレーへ。コーヒーの後に自動で届きます。|トレーが満杯でも遊べる？|直接渡せる料理は取れます。3列が詰まったら戻しましょう。全12面で星36個。戻す・ヒントは各面で初回のみ星が1つ減ります。
+フルーツ切りジャンプ|果物は1、木は2。1.25秒未満の間隔で木、果物、木を切ると基本5枚と追加3枚です。|再挑戦でまたもらえる？|取得済みの基本報酬は重複しません。金色のゴールで15枚追加です。
+毎日の消灯チャレンジ|4×4の全16マスを消します。押すと上下左右も反転。上段から進めます。|いつ更新される？|UTC午前0時、日本時間午前9時以降に開き直します。同じ日に繰り返しても連続日数は1日分です。`,
+ko:`무료 브라우저 게임 공략과 점수 안내|게임별 목표와 예시를 확인하세요. 매일 새 퍼즐을 원하면 오늘의 불 끄기에 도전하세요.|목표와 규칙|플레이 예시|자주 묻는 질문|게임 공략 보기|게임으로 돌아가기|기록은 현재 브라우저에 저장됩니다. 사이트 데이터 삭제 시 사라지며 다른 기기로 자동 이전되지 않습니다.|게임 공략
+카드 짝 맞추기|12장은 최소 6번에 맞출 수 있어요. 실패 후 새 카드를 먼저 열고 기억나는 짝을 찾으세요.|미리보기가 안 되는 이유는?|한 판에 한 번 2초만 볼 수 있어요. 열어 둔 카드가 있으면 먼저 짝을 마무리하세요.
+시간제 광산 게임|첫 두 단계는 각각 60초에 500점과 1000점이 목표예요. 100점 다음에 300점을 얻으면 보너스 포함 450점이에요.|돌은 언제 버리나요?|돌은 10점이에요. 회수 중 버리면 시간을 아끼지만 연속 보너스는 끊겨요. 단계마다 폭탄 3개와 자석 2회가 있어요.
+12회 블록 제거|방해되는 2개로 4점, 이어진 6개로 36점. 두 번에 40점이에요.|블록이 남았는데 끝났어요|12번 제거하면 끝나요. 대각선은 연결되지 않아요. 힌트는 현재 가장 큰 그룹을 표시해요.
+커피 만들기와 카페 경영|첫날은 뜨거운 컵에 커피와 물을 넣어 3잔을 만드세요. 3일째는 5잔 중 2잔이 완벽해야 해요. 19일부터 라테 아트가 등장해요.|연습은 어디서 하나요?|자유 제작은 시간제한과 수입이 없어요. 러시는 90초, 기존판은 주문 6개예요.
+불 끄기 퍼즐|모서리는 3칸, 가장자리는 4칸, 안쪽은 5칸이 바뀌어요. 첫 줄의 불을 아래에서 끄세요.|마지막 줄이 남으면?|첫 줄의 선택을 바꿔 보세요. 같은 칸을 두 번 누르면 원상 복구되지만 두 수가 들어요.
+숫자 슬라이드 퍼즐|옮길 숫자 옆에 빈칸을 두세요. 첫 줄은 1, 2, 3이며 5단계부터 4도 들어가요.|빈칸은 어디에 두나요?|마지막 줄은 7, 8, 빈칸 또는 13, 14, 15, 빈칸이에요. 힌트가 최단 경로를 보장하지는 않아요.
+하노이의 탑|3개일 때 작은 원판은 오른쪽, 중간은 가운데, 작은 원판은 가운데로 옮기면 큰 원판을 오른쪽에 놓을 수 있어요.|최소 이동 횟수는?|3개부터 7개까지 각각 7, 15, 31, 63, 127회예요.
+낚시와 바다 도감|10, 30, 60, 100, 200, 500m에서 종류별 2, 3, 4, 5, 6, 7개씩 필요해요. 첫 해역에서 18개를 잡아도 종류가 부족할 수 있어요.|다음 해역이 잠긴 이유는?|도감의 ✦를 확인하세요. 코인은 장비를 강화해요. 도구는 구매당 두 번, 매번 던지기 전에 사용하세요.
+물리 궁술 게임|화살은 처음에 18개, 다음은 24개예요. 첫 발을 보고 각도나 힘 중 하나만 바꿔 보세요.|왜 경비병이 쓰러지지 않나요?|두 번 맞혀야 하며 초록색 적이 동료를 치료해요. 빨간 경고를 주의하세요.
+길 그리기 퍼즐|완만하게 길을 연결하세요. 5단계부터 번개 표시 전에 속도를 내세요.|왜 차가 멈추나요?|43개 지점에 빈 곳이 없는지 보고 빨간 경사를 완만하게 만드세요. 수정은 출발 횟수에 포함되지 않아요.
+동물 카페 주문 퍼즐|고양이가 커피 다음 딸기를 원하면 다른 손님이 찾지 않는 딸기는 쟁반에 놓여요. 커피를 주면 자동으로 딸기도 나가요.|쟁반이 가득 찼다면?|바로 줄 수 있는 음식을 고르세요. 세 줄이 막히면 되돌리세요. 12단계에 별 36개이며 힌트와 되돌리기는 단계당 처음 한 번씩 별을 차감해요.
+점프 과일 자르기|과일은 1, 나무는 2코인이에요. 1.25초 미만 간격으로 나무, 과일, 나무를 자르면 기본 5개에 3개를 더 받아요.|다시 하면 또 받을 수 있나요?|이미 받은 기본 보상은 중복 지급되지 않아요. 황금 지점에 도착하면 15개가 추가돼요.
+오늘의 불 끄기|4×4의 16칸을 모두 끄세요. 누른 칸과 상하좌우가 바뀌어요. 첫 줄부터 해결하세요.|언제 바뀌나요?|UTC 자정, 한국 시간 오전 9시 이후 다시 열어 보세요. 같은 날 여러 번 성공해도 연속 기록은 하루만 늘어요.`
+};
+module.exports=lang=>{
+ const [ui,...rows]=text[lang].split("\n").map(r=>r.split("|"));
+ if(ui.length!==9||rows.length!==13||rows.some(r=>r.length!==4))throw Error(lang);
+ return {ui,rows};
+}

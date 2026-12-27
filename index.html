@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>UpUpDays • Tools & Games</title>
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      width: min(1120px, 91%);
+      background: #fffaf1;
+      color: #22221f;
+      font:
+        16px Arial,
+        "Microsoft YaHei",
+        sans-serif;
+    }
+    button,
+    a {
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+    header,
+    nav,
+    section,
+    footer,
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+    header {
+      height: 86px;
+      border-bottom: 1px solid #26262030;
+    }
+    .logo {
+      font-size: 25px;
+      letter-spacing: -1.3px;
+      font-weight: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo img {
+      width: 38px;
+      height: 38px;
+    }
+    button:hover,
+    a:hover {
+      color: #d84922;
+    }
+    .pill,
+    section button {
+      border: 1.5px solid;
+      border-radius: 40px;
+      padding: 10px 19px;
+      font-size: 14px;
+    }
+    .pill {
+      background: #ffda59;
+      box-shadow: 2px 3px #222;
+      color: #222 !important;
+    }
+    main {
+      text-align: center;
+      position: relative;
+      padding: 63px 0 59px;
+    }
+    h1 {
+      font-size: clamp(38px, 5vw, 64px);
+      letter-spacing: -0.066em;
+      line-height: 1.04;
+      margin: 0;
+      font-weight: 1000;
+    }
+    em {
+      font-style: normal;
+      color: #f45c35;
+    }
+    p {
+      color: #65625a;
+      line-height: 1.55;
+      margin: 18px 0 0;
+    }
+    main p {
+      font-size: 18px;
+    }
+    .side {
+      position: absolute;
+      width: 16%;
+      top: 27%;
+      left: 0;
+      transform: rotate(-12deg);
+    }
+    .right {
+      left: auto;
+      right: 0;
+      transform: rotate(14deg);
+      top: 35%;
+    }
+    section {
+      margin-bottom: 22px;
+    }
+    section nav {
+      gap: 9px;
+    }
+    section button {
+      border-color: #ddd9cf;
+    }
+    button.active {
+      background: #242420;
+      color: white;
+      border-color: #242420;
+    }
+    article {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 23px;
+      border: 1.6px solid #282822;
+      overflow: hidden;
+      transition: 0.2s;
+      text-align: left;
+      display: block;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 4px 5px #222;
+      color: #222;
+    }
+    .art {
+      position: relative;
+      border-bottom: 1.6px solid #222;
+    }
+    .art svg {
+      display: block;
+      width: 100%;
+    }
+    .tag {
+      position: absolute;
+      left: 15px;
+      top: 14px;
+      padding: 5px 10px;
+      border: 1px solid;
+      border-radius: 25px;
+      background: #fffaf1;
+      font-size: 11px;
+    }
+    .info {
+      padding: 18px 21px 23px;
+    }
+    .row {
+      font-size: 23px;
+      letter-spacing: -0.9px;
+      font-weight: 900;
+    }
+    .info p {
+      margin: 6px 0 0;
+      font-size: 14px;
+      font-weight: 400;
+    }
+    footer {
+      margin: 55px 0 25px;
+      border-top: 1px solid #ddd8ce;
+      padding-top: 23px;
+      font-size: 14px;
+    }
+    dialog {
+      width: min(430px, 94%);
+      border-radius: 25px;
+      background: #fffaf1;
+      padding: 30px;
+      border: 2px solid;
+      box-shadow: 5px 6px;
+      text-align: center;
+    }
+    dialog::backdrop {
+      background: #2228;
+    }
+    #close {
+      float: right;
+      font-size: 23px;
+    }
+    #board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 20px 0;
+    }
+    #board button {
+      background: #ffd35b;
+      border: 2px solid #222;
+      border-radius: 14px;
+      aspect-ratio: 1;
+      font-size: 30px;
+    }
+    #board .done {
+      background: #a4e5bc;
+    }
+    small {
+      color: #676359;
+    }
+    @media (max-width: 900px) {
+      article {
+        grid-template-columns: 1fr 1fr;
+      }
+      main p {
+        font-size: 15px;
+      }
+      .side {
+        width: 14%;
+      }
+    }
+    @media (max-width: 650px) {
+      header {
+        height: 72px;
+      }
+      header nav {
+        gap: 12px;
+        font-size: 14px;
+      }
+      .logo {
+        font-size: 20px;
+      }
+      .logo img {
+        width: 30px;
+        height: 30px;
+      }
+      .pill,
+      section button {
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+      main {
+        padding: 88px 0 36px;
+      }
+      .side {
+        width: 76px;
+        top: 8px;
+        left: 15%;
+      }
+      .right {
+        left: auto;
+        right: 15%;
+      }
+      h1 {
+        font-size: 8.5vw;
+      }
+      article {
+        grid-template-columns: 1fr;
+      }
+      section small {
+        display: none;
+      }
+      section {
+        gap: 4px;
+      }
+      main p {
+        max-width: 290px;
+        margin: 15px auto 0;
+      }
+      header .about {
+        display: none;
+      }
+    }
+
+    select {
+      background: #fffaf1;
+      color: inherit;
+      font: 600 14px Arial;
+      border: 0;
+      max-width: 110px;
+      cursor: pointer;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+    }
+    .info {
+      flex: 1;
+    }
+    main h1 {
+      max-width: 72%;
+      margin: auto;
+      text-wrap: balance;
+    }
+    main p {
+      max-width: 65%;
+      margin: 18px auto 0;
+    }
+    html:not(:lang(en)):not(:lang(zh)) h1 {
+      font-size: clamp(30px, 4vw, 50px);
+    }
+    :focus-visible {
+      outline: 3px solid #3868cd;
+      outline-offset: 3px;
+    }
+    @media (max-width: 700px) {
+      header,
+      header nav {
+        gap: 6px;
+      }
+      header {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 15px 0;
+        justify-content: space-around;
+      }
+      header .about {
+        display: none;
+      }
+      main h1,
+      main p {
+        max-width: 100%;
+      }
+      .side {
+        top: 7px;
+        width: 76px;
+      }
+      main {
+        padding-top: 90px;
+      }
+      .pill {
+        padding: 8px 10px;
+      }
+      select {
+        max-width: 85px;
+      }
+      section button {
+        padding: 9px 12px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card {
+        transition: none;
+      }
+    }
+
+    dialog:has(#arc) {
+      padding: 18px;
+      width: min(456px, 95vw);
+    }
+    #arc h2 {
+      margin: 5px 18px 10px;
+      font-size: 21px;
+    }
+    #arc p {
+      font-size: 14px;
+      margin: 5px auto;
+    }
+    #meter,
+    #result {
+      font-weight: bold;
+      margin: 12px;
+      white-space: pre-wrap;
+    }
+    #field {
+      padding: 12px;
+      border: 2px solid;
+      border-radius: 18px;
+      touch-action: manipulation;
+    }
+    .tiles,
+    .tray {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 4px;
+    }
+    .tiles > *,
+    .tray button {
+      display: grid;
+      place-content: center;
+      aspect-ratio: 1;
+      border-radius: 9px;
+      border: 1.5px solid #242420;
+      font-size: clamp(16px, 5vw, 24px);
+      box-shadow: inset 0 -4px #0001;
+    }
+    .tiles small {
+      font-size: 11px;
+      color: #222;
+    }
+    .tiles span {
+      opacity: 0.54;
+    }
+    .tiles span.lit {
+      opacity: 1;
+      outline: 3px solid #222;
+    }
+    #field .pill {
+      margin: 16px 0 4px;
+      background: white;
+      width: 95%;
+    }
+    .tray {
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .tray button {
+      background: white;
+      font-size: clamp(22px, 6vw, 34px);
+    }
+    .ticket,
+    .trophy {
+      font-size: clamp(24px, 6vw, 33px);
+      background: #fffaf1;
+      border: 2px dashed;
+      border-radius: 14px;
+      padding: 22px 2px;
+      margin: 12px 0 24px;
+    }
+    #field button:active {
+      transform: scale(0.93);
+    }
+  @media(min-width:901px){article.games{grid-template-columns:repeat(2,1fr);max-width:940px;margin:auto}}
+#recent,#records{text-align:center;margin:16px auto;line-height:2;font-size:14px}
+#recent a{margin:4px 10px;display:inline-block;text-decoration:underline}
+body[data-game] main,body[data-game] article,body[data-game] section,body[data-game] #recent,body[data-game] header button,body[data-game] footer button{display:none}
+body[data-game] dialog{position:relative;inset:auto;margin:32px auto 12px;max-height:none;overflow:visible}
+#back{display:block;text-align:center;margin:18px}
+.puzzle{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:6px}
+.cell{aspect-ratio:1;border-radius:12px;border:2px solid #222;font-size:clamp(20px,6vw,32px);box-shadow:inset 0 -4px #0001}
+.post{height:220px;display:flex;flex-direction:column-reverse;align-items:center;border-bottom:6px solid #222;background:linear-gradient(#282424,#282424) center bottom/6px 85% no-repeat}
+.post i{height:24px;border:2px solid #222;border-radius:12px}
+.chosen{background-color:#fff6;border-radius:14px}
+.chosen i:last-child{transform:translateY(-18px)}
+.actions{display:flex;align-items:center;justify-content:space-evenly}
+.actions button:disabled{opacity:.4}
+</style>
+  <header>
+    <a href="./index.html" class="logo"
+      ><img src="./favicon.svg" alt="" />UpUpDays</a
+    >
+    <nav>
+      <button class="about"></button
+      ><select id="lang"></select
+      ><button class="pill" id="random"></button>
+    </nav>
+  </header>
+  <main>
+    <div id="decor"></div>
+    <h1></h1>
+    <p></p>
+  </main>
+  <section>
+    <nav id="tabs"></nav>
+    <small></small>
+  </section>
+  <div id="recent"></div><article></article>
+  <footer>© 2026 UpUpDays<button class="about"></button></footer>
+  <dialog>
+    <button id="close" aria-label="Close">×</button>
+    <div id="content"></div>
+  </dialog><div id="records"></div>
+  <script src="locales.js"></script>
+  <script src="config.js"></script>
+  <script src="storage.js"></script>
+  <script src="analytics.js?v=games2"></script>
+  <script src="arcade.js?v=games2"></script>
+  <script src="puzzles.js"></script><script src="app.js?v=games2"></script>
+</html>
+
+

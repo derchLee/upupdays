@@ -1,0 +1,93 @@
+const copy={
+zh:[
+'常见问题','支持逐行对比的文本格式','不支持此格式的正文对比。请换用纯文本文件，或选择两个文件检查字节是否相同。','仅支持字节检查',
+'如何把一行 JSON 格式化并校验？','粘贴 JSON，选择 2 个空格、4 个空格或 Tab 缩进，再点击「格式化」。工具会先校验语法。只想检查错误时，可直接点击「校验」。',
+'JSON 校验失败，怎么找到错误行？','点击错误提示中的行号和列号即可跳到原文。先修复第一处错误再重新校验，缺少引号或逗号可能引起后续多处报错。',
+'压缩 JSON 会删除字符串里的空格或改变长整数吗？','「压缩为一行」只去掉字符串外的多余空白。字符串中的空格、转义写法和数字原文都会保留。',
+'对比 JSON 时，字段顺序不同算修改吗？','对象按键名匹配，键的排列顺序不影响结果。数组按位置比较。要检查缩进或键序的变化，请使用文件对比。',
+'JSON 会上传到服务器吗？输入有多大限制？','JSON 内容在浏览器内处理，刷新后清空。每侧最多 2 MiB，嵌套最多 256 层。需要保留结果时请先复制。',
+'如何在线对比两个文本文件？','将两个文件拖入页面，或分别粘贴到 A、B 栏，点击「开始对比」。可用上一处和下一处跳转，也可勾选「仅看差异」。',
+'能比较 PDF、Word 和 Excel 的内容吗？','这些格式只能检查文件字节是否一致。字节不同不代表正文不同。要逐行查看改动，请先将正文导出为 TXT，或将工作表导出为 CSV。',
+'为什么文件字节不同，却没有文本差异？','编码、BOM 或换行符不同都可能改变字节。检查两侧文件信息，重置忽略规则，必要时开启「严格比较换行符」。',
+'文本乱码怎么办？','在对应文件栏切换编码，可选 UTF-8、UTF-16LE、UTF-16BE 和 GB18030。旧版中文文本可以尝试 GB18030。',
+'文件会上传吗？最多能比较多大的文件？','文件在浏览器本地读取。逐行对比每侧最多 2 MiB、10 万行。仅比较字节时每侧最多 100 MiB。'],
+en:[
+'Frequently asked questions','Supported text formats','Text comparison is not supported for this format. Choose plain text or select two files to compare their bytes.','Byte comparison only',
+'How do I format and validate one-line JSON?','Paste JSON, choose two spaces, four spaces or a tab, then select Format. Formatting checks syntax first. Select Validate to check syntax alone.',
+'How do I find a JSON syntax error?','Select a line and column in the error list to jump to the source. Fix the first error and validate again. One missing quote or comma can cause several messages.',
+'Does minifying JSON change spaces in strings or large numbers?','Minify removes unnecessary whitespace outside strings. It preserves spaces inside strings, escape sequences and the original digits.',
+'Does key order matter when comparing JSON?','Objects are matched by key regardless of order. Arrays are compared by position. Use File Compare to check key order or indentation.',
+'Is JSON uploaded and what are the limits?','Processing stays in your browser. Each side accepts 2 MiB and up to 256 nesting levels. Copy results before refreshing.',
+'How do I compare two text files online?','Drop two files or paste text into A and B, then select Compare. Navigate between changes or select Only changes to hide matching sections.',
+'Can I compare PDF, Word or Excel content?','These files support byte checks only. Different bytes can still represent identical text. Export text to TXT or a worksheet to CSV for line comparison.',
+'Why are the bytes different when the text matches?','Encoding, a byte order mark or line endings can change the bytes. Check file details, reset ignore rules and enable Match line endings.',
+'How do I fix garbled text?','Change the encoding on the affected side. Try UTF-8, UTF-16LE, UTF-16BE or GB18030 for older Chinese text.',
+'Are files uploaded and how large can they be?','Files stay in your browser. Line comparison accepts up to 2 MiB and 100,000 lines per side. Byte comparison accepts 100 MiB per file.'],
+de:[
+'Häufige Fragen','Unterstützte Textformate','Textvergleich für dieses Format nicht unterstützt. Wählen Sie Textdateien oder vergleichen Sie die Bytes zweier Dateien.','Nur Bytevergleich',
+'Wie formatiere und prüfe ich einzeiliges JSON?','JSON einfügen, zwei oder vier Leerzeichen oder einen Tab wählen und formatieren. Die Syntax wird zuerst geprüft. Für die reine Prüfung genügt Prüfen.',
+'Wie finde ich fehlerhafte JSON-Zeilen?','Auf Zeile und Spalte klicken, den ersten Fehler beheben und erneut prüfen. Fehlende Anführungszeichen oder Kommas können Folgefehler auslösen.',
+'Bleiben Leerzeichen und große Zahlen beim Komprimieren erhalten?','Nur unnötiger Leerraum außerhalb von Zeichenketten entfällt. Leerzeichen in Zeichenketten, Escape-Sequenzen und Ziffern bleiben erhalten.',
+'Spielt die Reihenfolge der JSON-Schlüssel eine Rolle?','Objekte werden nach Schlüssel verglichen, Arrays nach Position. Für Einzüge und Schlüsselreihenfolge eignet sich der Dateivergleich.',
+'Wird JSON hochgeladen und welche Grenzen gelten?','Die Verarbeitung erfolgt im Browser. Pro Seite sind 2 MiB und 256 Ebenen möglich. Ergebnisse vor dem Neuladen kopieren.',
+'Wie vergleiche ich zwei Textdateien online?','Zwei Dateien ablegen oder Text in A und B einfügen und Vergleichen wählen. Mit Nur Änderungen lassen sich gleiche Abschnitte ausblenden.',
+'Kann ich Inhalte aus PDF, Word oder Excel vergleichen?','Hier werden nur Bytes geprüft. Abweichende Bytes bedeuten nicht zwingend andere Inhalte. Für den Zeilenvergleich Text als TXT oder Tabellen als CSV exportieren.',
+'Warum sind die Bytes bei gleichem Text verschieden?','Kodierung, BOM und Zeilenenden können abweichen. Dateidetails prüfen, Regeln zurücksetzen und den Vergleich der Zeilenenden aktivieren.',
+'Was hilft bei unleserlichen Zeichen?','Die Kodierung auf der betroffenen Seite ändern. Zur Wahl stehen UTF-8, UTF-16LE, UTF-16BE und GB18030.',
+'Werden Dateien hochgeladen und wie groß dürfen sie sein?','Dateien bleiben im Browser. Pro Datei gelten 2 MiB und 100.000 Zeilen für Text oder 100 MiB für den Bytevergleich.'],
+fr:[
+'Questions fréquentes','Formats texte pris en charge','Comparaison du contenu indisponible pour ce format. Choisissez du texte brut ou comparez les octets de deux fichiers.','Octets uniquement',
+'Comment formater et valider du JSON sur une seule ligne ?','Collez le JSON, choisissez deux ou quatre espaces ou une tabulation puis formatez. La syntaxe est vérifiée avant le formatage. Valider permet de la vérifier seule.',
+'Comment retrouver une erreur de syntaxe JSON ?','Cliquez sur la ligne et la colonne indiquées. Corrigez la première erreur puis relancez la validation. Une virgule ou un guillemet manquant peut provoquer plusieurs erreurs.',
+'Le compactage change-t-il les espaces ou les grands nombres ?','Seuls les espaces inutiles hors des chaînes sont supprimés. Les espaces internes, les séquences d’échappement et les chiffres sont conservés.',
+'L’ordre des clés JSON compte-t-il ?','Les objets sont comparés par clé et les tableaux par position. Utilisez le comparateur de fichiers pour vérifier l’ordre des clés ou les retraits.',
+'Le JSON est-il envoyé au serveur ? Quelles limites ?','Le traitement reste dans le navigateur. Chaque côté accepte 2 Mio et 256 niveaux. Copiez le résultat avant de recharger la page.',
+'Comment comparer deux fichiers texte en ligne ?','Déposez deux fichiers ou collez le texte dans A et B, puis cliquez sur Comparer. Affichez les différences seules pour masquer les passages identiques.',
+'Peut-on comparer le contenu de PDF, Word ou Excel ?','Seuls les octets sont comparés. Des octets différents peuvent représenter le même texte. Exportez le texte en TXT ou la feuille en CSV pour comparer les lignes.',
+'Pourquoi les octets diffèrent-ils quand le texte est identique ?','Vérifiez l’encodage, le BOM et les fins de ligne. Réinitialisez les règles et activez la comparaison des fins de ligne.',
+'Comment corriger les caractères illisibles ?','Changez l’encodage du fichier concerné. Vous pouvez choisir UTF-8, UTF-16LE, UTF-16BE ou GB18030.',
+'Les fichiers sont-ils envoyés au serveur ? Quelle taille maximale ?','Les fichiers restent dans le navigateur. Limites par fichier de 2 Mio et 100 000 lignes pour le texte, ou 100 Mio pour les octets.'],
+es:[
+'Preguntas frecuentes','Formatos de texto compatibles','Este formato no admite comparación de contenido. Elige texto plano o compara los bytes de dos archivos.','Solo comparación de bytes',
+'¿Cómo formatear y validar JSON de una sola línea?','Pega el JSON, elige dos o cuatro espacios o una tabulación y pulsa Formatear. Primero se valida la sintaxis. Para comprobarla sin formatear, pulsa Validar.',
+'¿Cómo localizar errores de sintaxis JSON?','Pulsa la línea y columna indicadas. Corrige el primer error y vuelve a validar. Una comilla o coma ausente puede provocar varios avisos.',
+'¿La compresión modifica los espacios o números grandes?','Solo elimina espacios innecesarios fuera de las cadenas. Conserva los espacios internos, las secuencias de escape y los dígitos originales.',
+'¿Importa el orden de las claves JSON?','Los objetos se comparan por clave y las matrices por posición. Para revisar la sangría o el orden de las claves, usa el comparador de archivos.',
+'¿Se envía el JSON al servidor? ¿Qué límites hay?','El JSON se procesa en el navegador. Cada lado admite 2 MiB y 256 niveles. Copia el resultado antes de recargar.',
+'¿Cómo comparar dos archivos de texto en línea?','Arrastra dos archivos o pega texto en A y B y pulsa Comparar. Activa Solo cambios para ocultar los bloques iguales.',
+'¿Se puede comparar el contenido de PDF, Word o Excel?','Solo se comprueban los bytes. Bytes distintos pueden representar el mismo texto. Exporta el texto a TXT o la hoja a CSV para comparar líneas.',
+'¿Por qué difieren los bytes si coincide el texto?','La codificación, el BOM o los saltos de línea pueden variar. Restablece las reglas y activa la comparación de saltos de línea.',
+'¿Cómo corregir caracteres ilegibles?','Cambia la codificación del lado afectado. Puedes elegir UTF-8, UTF-16LE, UTF-16BE o GB18030.',
+'¿Se suben los archivos? ¿Cuál es el tamaño máximo?','Los archivos permanecen en el navegador. Cada archivo admite hasta 2 MiB y 100.000 líneas de texto o 100 MiB para comparar bytes.'],
+ja:[
+'よくある質問','行単位で比較できるテキスト形式','この形式の本文比較には対応していません。テキストに変換するか、2 ファイルのバイトを比較してください。','バイト比較のみ',
+'1 行の JSON を整形・検証するには？','JSON を貼り付け、スペース 2 個、4 個またはタブを選び、整形します。構文は整形前に検証されます。検証のみも可能です。',
+'JSON のエラー行を見つけるには？','表示された行と列をクリックします。引用符やカンマの不足で複数のエラーが出るため、最初のエラーを直して再検証します。',
+'圧縮すると文字列の空白や大きな整数が変わりますか？','文字列の外の不要な空白だけを削除します。文字列内の空白、エスケープ、数値の表記は保持されます。',
+'JSON のキーの順序は比較に影響しますか？','オブジェクトはキーで、配列は位置で比較します。キー順やインデントの違いはファイル比較で確認できます。',
+'JSON は送信されますか？入力上限は？','ブラウザ内で処理します。各側 2 MiB、最大 256 階層です。再読み込み前に結果をコピーしてください。',
+'テキストファイルをオンラインで比較するには？','2 つのファイルをドロップするか、A と B に貼り付けて比較します。差分のみを選ぶと一致部分を折りたためます。',
+'PDF、Word、Excel の本文を比較できますか？','バイトの一致のみ確認できます。バイトが異なっても本文が同じ場合があります。本文は TXT、シートは CSV に変換して比較してください。',
+'本文が同じでもバイトが違うのはなぜですか？','文字コード、BOM、改行コードが原因の場合があります。設定をリセットして改行コードの比較を有効にしてください。',
+'文字化けを直すには？','該当する側の文字コードを UTF-8、UTF-16LE、UTF-16BE、GB18030 から選び直してください。',
+'ファイルは送信されますか？上限は？','ブラウザ内で処理します。各ファイルの上限はテキスト比較で 2 MiB・10 万行、バイト比較で 100 MiB です。'],
+ko:[
+'자주 묻는 질문','줄 단위 비교 지원 형식','이 형식은 본문 비교를 지원하지 않습니다. 일반 텍스트를 선택하거나 두 파일의 바이트를 비교하세요.','바이트 비교만 지원',
+'한 줄 JSON을 정렬하고 검사하려면?','JSON을 붙여 넣고 공백 2개, 4개 또는 탭을 선택한 뒤 정렬하세요. 먼저 구문을 검사합니다. 검사만 할 수도 있습니다.',
+'JSON 오류가 발생한 줄을 찾으려면?','표시된 행과 열을 누르세요. 따옴표나 쉼표가 빠지면 여러 오류가 생길 수 있으므로 첫 오류부터 고치고 다시 검사하세요.',
+'압축하면 문자열의 공백이나 큰 정수가 바뀌나요?','문자열 밖의 불필요한 공백만 제거합니다. 문자열 안의 공백, 이스케이프 및 숫자 표기는 유지됩니다.',
+'JSON 키 순서가 비교에 영향을 주나요?','객체는 키로, 배열은 위치로 비교합니다. 키 순서나 들여쓰기 차이는 파일 비교로 확인하세요.',
+'JSON이 서버로 전송되나요? 입력 제한은 얼마인가요?','브라우저 안에서 처리합니다. 양쪽 각각 2 MiB, 최대 256단계입니다. 새로고침 전에 결과를 복사하세요.',
+'온라인에서 두 텍스트 파일을 비교하려면?','파일 두 개를 끌어 놓거나 A와 B에 텍스트를 붙여 넣고 비교하세요. 차이만 보기를 켜면 같은 부분을 접을 수 있습니다.',
+'PDF, Word, Excel 본문을 비교할 수 있나요?','바이트 일치 여부만 확인합니다. 바이트가 달라도 본문은 같을 수 있습니다. 본문은 TXT로, 시트는 CSV로 내보낸 뒤 비교하세요.',
+'텍스트가 같은데 바이트가 다른 이유는 무엇인가요?','인코딩, BOM 또는 줄바꿈 문자가 다를 수 있습니다. 규칙을 초기화하고 줄바꿈 문자 비교를 켜세요.',
+'깨진 글자를 바로잡으려면?','해당 파일의 인코딩을 UTF-8, UTF-16LE, UTF-16BE 또는 GB18030으로 변경하세요.',
+'파일이 업로드되나요? 크기 제한은 얼마인가요?','브라우저에서만 처리합니다. 텍스트는 파일당 2 MiB 및 10만 줄, 바이트 비교는 파일당 100 MiB까지 가능합니다.']}
+module.exports=(lang,slug)=>{
+const v=copy[lang]
+if(v?.length!==24||v.some(x=>!x))throw Error('Missing FAQ '+lang)
+const [heading,formats,unsupported,bytes]=v
+const start=slug==='json'?4:14
+const questions=Array.from({length:5},(_,i)=>({name:v[start+i*2],answer:v[start+i*2+1]}))
+return {heading,formats,unsupported,bytes,questions}
+}

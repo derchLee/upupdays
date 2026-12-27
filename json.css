@@ -1,0 +1,363 @@
+#jsonapp {
+  margin: 32px 0 64px;
+  overflow-wrap: anywhere;
+}
+#jsonapp [hidden] {
+  display: none !important;
+}
+#jsonapp h1 {
+  font-size: clamp(26px, 4vw, 44px);
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+#jsonapp p {
+  color: #536154;
+  font-size: 14px;
+  margin: 10px 0 22px;
+}
+.jr {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#jsonapp button,
+#jsonapp select {
+  border: 1.5px solid #22221f;
+  border-radius: 12px;
+  background: white;
+  padding: 9px 14px;
+  font-size: 14px;
+  color: #22221f;
+}
+#jsonapp button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#jsonapp button[aria-pressed="true"] {
+  background: #22221f;
+  color: white;
+}
+#jsonapp :is(#pretty, #diff) {
+  background: #ffda56;
+  box-shadow: 2px 2px #22221f;
+}
+#jsonapp button:hover:enabled {
+  background: #ffebaa;
+  color: #222;
+}
+#actions {
+  margin: 18px 0 14px;
+}
+#sample,
+.jp label {
+  margin-right: 0;
+  margin-left: auto;
+}
+.jp label {
+  margin: 0 auto 0 0;
+  font-weight: bold;
+}
+.jgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.jp {
+  border: 2px solid;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 3px 4px #22221f;
+}
+.jp .jr {
+  padding: 10px 14px;
+  border-bottom: 1px solid #222;
+  background: #e8e4ff;
+}
+.jp:last-child .jr {
+  background: #cef2dc;
+}
+#jsonapp .jp button {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.jp textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  padding: 16px;
+  resize: vertical;
+  height: 54vh;
+  min-height: 340px;
+  font:
+    15px/1.6 Consolas,
+    monospace;
+  outline-offset: -4px;
+  tab-size: 4;
+}
+#report {
+  margin: 20px 0;
+  font-weight: bold;
+  white-space: pre-wrap;
+}
+#changes details {
+  background: white;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+#changes summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+#changes pre {
+  white-space: pre-wrap;
+  max-height: 260px;
+  overflow: auto;
+}
+#changes .jr {
+  margin-bottom: 12px;
+}
+@media (max-width: 700px) {
+  .jgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .jp textarea {
+    height: 42vh;
+    min-height: 260px;
+  }
+  #sample {
+    margin-left: 0;
+  }
+}
+
+#jsonapp dialog.jfull[open] {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 8px;
+  box-sizing: border-box;
+  background: #fffaf1;
+  border: none;
+  margin: 0;
+  display: block;
+}
+body:has(.jfull[open]) {
+  overflow: hidden;
+}
+.jfull .jp,
+.jfull .jtable {
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.jfull .jp textarea,
+.jfull .jscroll {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+  resize: none;
+}
+.jfull .jr {
+  flex: none;
+}
+#jsonapp .jtable button {
+  font-size: 13px;
+  padding: 6px 10px;
+}
+.jpair.focused {
+  outline: 2px solid #3364ae;
+  outline-offset: -2px;
+}
+
+.jtable {
+  border: 2px solid #222;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  margin-bottom: 20px;
+}
+.jtable .jr {
+  padding: 8px 14px;
+  background: #fff0c8;
+}
+.jtable strong {
+  margin-right: auto;
+}
+.jscroll {
+  max-height: 70vh;
+  overflow: auto;
+  position: relative;
+  tab-size: 4;
+}
+.jpair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.jpair code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font:
+    14px/1.65 Consolas,
+    monospace;
+  padding: 1px 8px 1px 24px;
+  position: relative;
+  min-width: 0;
+}
+.jpair code:before {
+  content: attr(data-mark);
+  position: absolute;
+  left: 6px;
+  font-weight: bold;
+}
+.jpair code + code {
+  border-left: 1px solid #ccc;
+}
+.jpair.ins code:last-child {
+  background: #d6f8df;
+  color: #135b31;
+}
+.jpair.del code:first-child {
+  background: #ffe1df;
+  color: #8a2222;
+}
+.jpair.mod code {
+  background: #ffefb8;
+  color: #674800;
+}
+.jpair code:empty {
+  background: #f6f5f2;
+}
+#report {
+  scroll-margin-top: 12px;
+}
+@media (max-width: 700px) {
+  .jpair code {
+    font-size: 12px;
+    padding-left: 15px;
+    padding-right: 3px;
+  }
+  .jpair code:before {
+    left: 3px;
+  }
+}
+#jsonapp .wrapLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 0;
+}
+.wrapCheck {
+  width: 17px;
+  height: 17px;
+  accent-color: #22221f;
+}
+.jp textarea {
+  overflow: auto;
+}
+#jsonapp:not(.wrapping) textarea {
+  white-space: pre;
+  overflow-wrap: normal;
+}
+.jframe {
+  display: flex;
+  min-height: 0;
+}
+.jfull .jframe {
+  flex: 1;
+}
+.jframe .jscroll {
+  min-width: 0;
+  flex: 1;
+}
+.jright {
+  border-left: 1px solid #ccc;
+}
+#jsonapp:not(.wrapping) .jpair {
+  display: block;
+  width: max-content;
+  min-width: max(100%, var(--lineWidth, 0px));
+}
+#jsonapp:not(.wrapping) .jpair code {
+  display: block;
+  white-space: pre;
+  overflow-wrap: normal;
+  height: 1.65em;
+  box-sizing: content-box;
+}
+#jsonapp:not(.wrapping) .jleft .ins code,
+#jsonapp:not(.wrapping) .jright .del code {
+  background: #f6f5f2;
+}
+.jp {
+  position: relative;
+  --gutter: calc(var(--digits, 2) * 9px + 18px);
+}
+.jp textarea {
+  padding-left: calc(var(--gutter) + 10px);
+  background-color: white;
+}
+.jnums {
+  position: absolute;
+  left: 0;
+  width: var(--gutter);
+  overflow: hidden;
+  background: #f6f5f2;
+  border-right: 1px solid #ddd;
+  pointer-events: none;
+  user-select: none;
+  color: #626568;
+  font:
+    13px/24px Consolas,
+    monospace;
+}
+.jnums span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding-right: 8px;
+  text-align: right;
+}
+.jnums .bad {
+  background: #b62828;
+  color: white;
+  font-weight: bold;
+}
+.jmirror {
+  position: absolute;
+  left: 0;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  font:
+    15px/24px Consolas,
+    monospace;
+  tab-size: 4;
+}
+.jpair code {
+  padding-left: calc(var(--digits, 2) * 1ch + 32px);
+}
+.jpair code:before {
+  content: attr(data-line) " " attr(data-mark);
+  white-space: pre;
+  text-align: right;
+  width: calc((var(--digits, 2) + 2) * 1ch);
+  font-weight: normal;
+  opacity: 0.8;
+}
+#jsonapp #report button {
+  color: #a32020;
+  border-color: #cf7676;
+  margin: 3px;
+  text-align: left;
+}
